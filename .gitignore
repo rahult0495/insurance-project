@@ -1,0 +1,4 @@
+*.log
+.metadata/
+target/
+node_modules/

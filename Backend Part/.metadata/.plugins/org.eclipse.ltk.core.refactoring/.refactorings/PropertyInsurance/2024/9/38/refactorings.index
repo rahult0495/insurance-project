@@ -1,0 +1,10 @@
+1726632468635	Rename type 'CustomerSignUpPage'
+1726632487672	Rename type 'CustomerSignUpPageDto'
+1726636395812	Rename package 'com.propertyInsurance.serviceImplements'
+1726636418317	Rename type 'StructureImplements'
+1726636448758	Delete element
+1726637659200	Rename package 'com.propertyInsurance.service'
+1726637676105	Rename type 'StructureService'
+1726639968065	Rename compilation unit 'StructureControl.java'
+1726724574763	Rename type 'CustomerSignUpService'
+1726724645090	Rename type 'CustomerSIgnUpInterface'
